@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-03T10:00:05.435Z",
+  "exportedAt": "2026-12-04T10:00:05.721Z",
   "totalPages": 1010,
   "fullyPassed": 734,
   "fullyReviewedWithFailures": 77,
@@ -8,7 +8,7 @@
   "thisMonth": 0,
   "today": 0,
   "dailyGoal": 10,
-  "behind": 944,
+  "behind": 954,
   "doneSinceTrackingStart": 756,
   "trackingStart": "2026-04-08",
   "checks": {
